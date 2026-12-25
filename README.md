@@ -17,19 +17,19 @@ A bank heist for 8 players in a browser tab. The city, the crew, the cars and th
 
 <br>
 
-### Open source, redesigned
+### Open source, my edition
 
-Eight projects I like, with new covers and READMEs by me. The software belongs to its authors, named on each cover.
+Eight open source tools for AI work, with my own design. Each page credits its author.
 
 <p>
-<a href="https://github.com/loganknox/freefall"><img src="assets/series/freefall.webp" alt="Freefall. Talk, and it clicks. By Walid Boulanouar" width="49%"></a>
-<a href="https://github.com/loganknox/free-claude-code"><img src="assets/series/free-claude-code.webp" alt="Free Claude Code. One terminal, any model. By Ali Khokhar" width="49%"></a>
-<a href="https://github.com/loganknox/obscura"><img src="assets/series/obscura.webp" alt="Obscura. A browser for agents, in Rust. By h4ckf0r0day" width="49%"></a>
-<a href="https://github.com/loganknox/agency-agents"><img src="assets/series/agency-agents.webp" alt="Agency Agents. Hire a whole team of agents. By Michael Sitarzewski" width="49%"></a>
-<a href="https://github.com/loganknox/agents"><img src="assets/series/agents.webp" alt="Agents. 93 plugins, seven coding tools. By Seth Hobson" width="49%"></a>
-<a href="https://github.com/loganknox/agent-skills"><img src="assets/series/agent-skills.webp" alt="Agent Skills. Six gates from idea to ship. By Addy Osmani" width="49%"></a>
-<a href="https://github.com/loganknox/cinetic"><img src="assets/series/cinetic.webp" alt="Cinetic. Motion design your agent can cut. By Leon Lin" width="49%"></a>
-<a href="https://github.com/loganknox/darkline"><img src="assets/series/darkline.webp" alt="Darkline. Your PDFs stay on your machine. By Anomaly" width="49%"></a>
+<a href="https://github.com/loganknox/freefall"><img src="assets/series/freefall.webp" alt="Freefall. Talk, and it clicks" width="49%"></a>
+<a href="https://github.com/loganknox/free-claude-code"><img src="assets/series/free-claude-code.webp" alt="Free Claude Code. One terminal, any model" width="49%"></a>
+<a href="https://github.com/loganknox/obscura"><img src="assets/series/obscura.webp" alt="Obscura. A browser for agents, in Rust" width="49%"></a>
+<a href="https://github.com/loganknox/agency-agents"><img src="assets/series/agency-agents.webp" alt="Agency Agents. Hire a whole team of agents" width="49%"></a>
+<a href="https://github.com/loganknox/agents"><img src="assets/series/agents.webp" alt="Agents. 93 plugins, seven coding tools" width="49%"></a>
+<a href="https://github.com/loganknox/agent-skills"><img src="assets/series/agent-skills.webp" alt="Agent Skills. Six gates from idea to ship" width="49%"></a>
+<a href="https://github.com/loganknox/cinetic"><img src="assets/series/cinetic.webp" alt="Cinetic. Motion design your agent can cut" width="49%"></a>
+<a href="https://github.com/loganknox/darkline"><img src="assets/series/darkline.webp" alt="Darkline. Your PDFs stay on your machine" width="49%"></a>
 </p>
 
 <br>
