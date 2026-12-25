@@ -21,19 +21,14 @@ A bank heist for 8 players in a browser tab. The city, the crew, the cars and th
 
 Eight tools for AI work, redesigned and packaged by me.
 
-<p>
-<a href="https://github.com/loganknox/freefall"><img src="assets/series/freefall.webp" alt="Freefall. Talk, and it clicks" width="49%"></a>
-<a href="https://github.com/loganknox/free-claude-code"><img src="assets/series/free-claude-code.webp" alt="Free Claude Code. One terminal, any model" width="49%"></a>
-<a href="https://github.com/loganknox/obscura"><img src="assets/series/obscura.webp" alt="Obscura. A browser for agents, in Rust" width="49%"></a>
-<a href="https://github.com/loganknox/agency-agents"><img src="assets/series/agency-agents.webp" alt="Agency Agents. Hire a whole team of agents" width="49%"></a>
-<a href="https://github.com/loganknox/agents"><img src="assets/series/agents.webp" alt="Agents. 93 plugins, seven coding tools" width="49%"></a>
-<a href="https://github.com/loganknox/agent-skills"><img src="assets/series/agent-skills.webp" alt="Agent Skills. Six gates from idea to ship" width="49%"></a>
-<a href="https://github.com/loganknox/cinetic"><img src="assets/series/cinetic.webp" alt="Cinetic. Motion design your agent can cut" width="49%"></a>
-<a href="https://github.com/loganknox/darkline"><img src="assets/series/darkline.webp" alt="Darkline. Your PDFs stay on your machine" width="49%"></a>
-</p>
+<p><a href="https://github.com/loganknox/freefall"><img src="assets/series/freefall.webp" alt="Freefall. Talk, and it clicks" width="50%" align="top"></a><a href="https://github.com/loganknox/free-claude-code"><img src="assets/series/free-claude-code.webp" alt="Free Claude Code. One terminal, any model" width="50%" align="top"></a><a href="https://github.com/loganknox/obscura"><img src="assets/series/obscura.webp" alt="Obscura. A browser for agents, in Rust" width="50%" align="top"></a><a href="https://github.com/loganknox/agency-agents"><img src="assets/series/agency-agents.webp" alt="Agency Agents. Hire a whole team of agents" width="50%" align="top"></a><a href="https://github.com/loganknox/agents"><img src="assets/series/agents.webp" alt="Agents. 93 plugins, seven coding tools" width="50%" align="top"></a><a href="https://github.com/loganknox/agent-skills"><img src="assets/series/agent-skills.webp" alt="Agent Skills. Six gates from idea to ship" width="50%" align="top"></a><a href="https://github.com/loganknox/cinetic"><img src="assets/series/cinetic.webp" alt="Cinetic. Motion design your agent can cut" width="50%" align="top"></a><a href="https://github.com/loganknox/darkline"><img src="assets/series/darkline.webp" alt="Darkline. Your PDFs stay on your machine" width="50%" align="top"></a></p>
 
 <br>
 
-**I work with** TypeScript, Python, React, Next.js, Three.js, Node.js, FastAPI, Postgres, Expo, Remotion, ComfyUI and the Claude API.
+### What I build with
 
-More projects are on their way here.
+<img src="assets/stack.svg" alt="Interface: TypeScript, React, Next.js, Expo. 3D and film: Three.js, Remotion, ComfyUI. Server: Node.js, Python, FastAPI, Postgres. AI: Claude API, agents, voice." width="100%">
+
+<br>
+
+<a href="https://github.com/loganknox?tab=repositories"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/sign-still.svg"><img src="assets/sign.svg" alt="Logan Knox. See every repository." width="100%"></picture></a>
