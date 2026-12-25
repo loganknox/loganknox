@@ -9,6 +9,28 @@ Agents that work on a schedule and check what they did. Phone voices that run on
 
 <br>
 
+<p><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/remake/words-still.webp"><img src="assets/remake/words.webp" alt="Any app, my way." width="100%"></picture></p>
+
+### Give me any app. I'll rebuild how it looks and how you use it.
+
+I start from an open source app. The engine stays. The interface is new.
+
+<a href="https://github.com/loganknox/free-claude-code"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/remake/fcc-still.webp"><img src="assets/remake/fcc.webp" alt="Before: a page of dropdowns. After: Free Claude Code with a colored cable from each Claude model to the model that answers it. A plug is dragged to another model, then the page turns dark." width="100%"></picture></a>
+
+### [Free Claude Code](https://github.com/loganknox/free-claude-code)
+
+Choosing a model was a page of dropdowns. Now you plug it in with a cable.
+
+<br>
+
+<a href="https://github.com/loganknox/librefilenow"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/remake/lfn-still.webp"><img src="assets/remake/lfn.webp" alt="Before: a small box to paste a link. After: LibreFileNow with a large arrow made of dots. A video link is pasted, the dots become a play symbol and fill with ink as the file downloads." width="100%"></picture></a>
+
+### [LibreFileNow](https://github.com/loganknox/librefilenow)
+
+Home was a box to paste a link. Now the page prints your download, dot by dot. Inside, the app keeps its original name, LibreGet.
+
+<br>
+
 <a href="https://github.com/loganknox/noche-de-golpe"><img src="https://raw.githubusercontent.com/loganknox/noche-de-golpe/main/docs/poster.jpg" alt="Noche de Golpe" width="100%"></a>
 
 ### [Noche de Golpe](https://github.com/loganknox/noche-de-golpe)
@@ -19,9 +41,9 @@ A bank heist for 8 players in a browser tab. The city, the crew, the cars and th
 
 ### Open source editions
 
-Eight tools for AI work, redesigned and packaged by me.
+Seven more open source tools, with new covers and guides by me.
 
-<p><a href="https://github.com/loganknox/freefall"><img src="assets/series/freefall.webp" alt="Freefall. Talk, and it clicks" width="50%" align="top"></a><a href="https://github.com/loganknox/free-claude-code"><img src="assets/series/free-claude-code.webp" alt="Free Claude Code. One terminal, any model" width="50%" align="top"></a><a href="https://github.com/loganknox/obscura"><img src="assets/series/obscura.webp" alt="Obscura. A browser for agents, in Rust" width="50%" align="top"></a><a href="https://github.com/loganknox/agency-agents"><img src="assets/series/agency-agents.webp" alt="Agency Agents. Hire a whole team of agents" width="50%" align="top"></a><a href="https://github.com/loganknox/agents"><img src="assets/series/agents.webp" alt="Agents. 93 plugins, seven coding tools" width="50%" align="top"></a><a href="https://github.com/loganknox/agent-skills"><img src="assets/series/agent-skills.webp" alt="Agent Skills. Six gates from idea to ship" width="50%" align="top"></a><a href="https://github.com/loganknox/cinetic"><img src="assets/series/cinetic.webp" alt="Cinetic. Motion design your agent can cut" width="50%" align="top"></a><a href="https://github.com/loganknox/darkline"><img src="assets/series/darkline.webp" alt="Darkline. Your PDFs stay on your machine" width="50%" align="top"></a></p>
+<p><a href="https://github.com/loganknox/freefall"><img src="assets/series/freefall.webp" alt="Freefall. Talk, and it clicks" width="50%" align="top"></a><a href="https://github.com/loganknox/obscura"><img src="assets/series/obscura.webp" alt="Obscura. A browser for agents, in Rust" width="50%" align="top"></a><a href="https://github.com/loganknox/agency-agents"><img src="assets/series/agency-agents.webp" alt="Agency Agents. Hire a whole team of agents" width="50%" align="top"></a><a href="https://github.com/loganknox/agents"><img src="assets/series/agents.webp" alt="Agents. 93 plugins, seven coding tools" width="50%" align="top"></a><a href="https://github.com/loganknox/agent-skills"><img src="assets/series/agent-skills.webp" alt="Agent Skills. Six gates from idea to ship" width="33.3%" align="top"></a><a href="https://github.com/loganknox/cinetic"><img src="assets/series/cinetic.webp" alt="Cinetic. Motion design your agent can cut" width="33.3%" align="top"></a><a href="https://github.com/loganknox/darkline"><img src="assets/series/darkline.webp" alt="Darkline. Your PDFs stay on your machine" width="33.3%" align="top"></a></p>
 
 <br>
 
