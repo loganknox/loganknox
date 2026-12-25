@@ -17,9 +17,9 @@ A bank heist for 8 players in a browser tab. The city, the crew, the cars and th
 
 <br>
 
-### Open source, my edition
+### Open source editions
 
-Eight open source tools for AI work, with my own design. Each page credits its author.
+Eight tools for AI work, redesigned and packaged by me.
 
 <p>
 <a href="https://github.com/loganknox/freefall"><img src="assets/series/freefall.webp" alt="Freefall. Talk, and it clicks" width="49%"></a>
